@@ -1,7 +1,9 @@
 # neuromatch
 
-What I learn from Neuromatch's comp neuro, deep learning and NeuroAI courses, 1–2 hours a day for ~200 days. I announced it in [this post on X](https://x.com/bkowshik/status/2133028955041259665).
-
-## Comp neuro
-
-![Side view of the left half of the human brain, with 22 areas colored by function and labeled](comp-neuro/assets/brain-functional-areas.svg)
+> Brain-Computer Interfaces (BCIs) fascinate me. I want to get really good at decoding the brain. For ~200 days, I'm taking [@neuromatch](https://x.com/neuromatch)'s comp neuro, deep learning and NeuroAI courses, 1–2 hours a day.
+>
+> I'll share what I learn as I go, starting today.
+>
+> #OneThoughtAway
+>
+> [Post on X, December 16, 2026](https://x.com/bkowshik/status/2133028955041259665)
