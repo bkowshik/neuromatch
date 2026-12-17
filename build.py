@@ -124,28 +124,19 @@ addEventListener('keydown', e => {
 HOME_STYLE = """:root { color-scheme: light dark; --paper: #faf9f5; --ink: #141413; --soft: #30302e; --muted: #6b6a63; --line: #e5e2d7; --accent: #5b4fc9; }
 @media (prefers-color-scheme: dark) { :root { --paper: #1b1a18; --ink: #eeede7; --soft: #cfcdc4; --muted: #a3a197; --line: #353430; --accent: #b4a9ff; } }
 body { background: var(--paper); color: var(--ink); font-family: "Source Serif 4", Georgia, serif; }
-main { max-width: 1024px; margin: 0 auto; padding: clamp(40px, 7vw, 80px) 16px 96px; }
+main { max-width: 888px; margin: 0 auto; padding: clamp(40px, 7vw, 80px) 16px 96px; }
 a { color: inherit; }
 a:focus-visible { outline: 2px dashed var(--accent); outline-offset: 4px; }
-h1, h2, h3 { margin: 0; font-weight: 400; }
+h1, h2 { margin: 0; font-weight: 400; }
 h1 { font-size: clamp(2.6rem, 6.4vw, 3.9rem); line-height: 1.05; letter-spacing: -.02em; text-wrap: balance; }
 header p { max-width: 42rem; margin: 28px 0 0; color: var(--soft); font-size: 1.2rem; line-height: 1.625; }
-header a { text-decoration: underline 1px color-mix(in srgb, var(--ink) 30%, transparent); text-underline-offset: 4px; }
-header a:hover { text-decoration-color: var(--ink); }
 section { display: grid; gap: 20px 40px; margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--line); }
 h2 { color: var(--muted); font-size: 1.3rem; line-height: 1.375; }
 h2 span { display: block; margin-top: 4px; font: 14px/20px "Instrument Sans", sans-serif; }
-ul { display: grid; gap: 40px 32px; margin: 0; padding: 0; list-style: none; }
-li a { display: block; text-decoration: none; }
-h3 { margin-bottom: 14px; font-size: 1.45rem; line-height: 1.375; text-wrap: balance; }
-li img { border: 1px solid var(--line); border-radius: 6px; background: #121212; }
-li a:hover h3 { text-decoration: underline 1px; text-underline-offset: 4px; }
-@media (min-width: 768px) {
-  section { grid-template-columns: 9rem minmax(0, 1fr); padding-top: 40px; }
-  ul { grid-template-columns: 1fr 1fr; }
-  li { display: grid; align-content: end; }
-  li:only-child { grid-column: 1 / -1; }
-}"""
+ul { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; font-size: 1.3rem; line-height: 1.375; }
+header a, li a { text-decoration: underline 1px color-mix(in srgb, var(--ink) 30%, transparent); text-underline-offset: 4px; }
+header a:hover, li a:hover { text-decoration-color: var(--ink); }
+@media (min-width: 768px) { section { grid-template-columns: 9rem minmax(0, 1fr); padding-top: 40px; } }"""
 
 HOME_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
              'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
@@ -185,11 +176,11 @@ def size(course, path):
     return [re.search(rf'\b{side}="([\d.]+)"', tag)[1] for side in ("width", "height")]
 
 
-def image(course, path, alt, lazy=False):
+def image(course, path, alt):
     """An <img> with the drawing's own size, so the page keeps its place while the drawing loads."""
     width, height = size(course, path)
-    return (f'<img src="/{escape(path)}" width="{width}" height="{height}" alt="{escape(alt)}" draggable="false"'
-            f'{" loading=lazy" if lazy else ""}>')
+    return (f'<img src="/{escape(path)}" width="{width}" height="{height}" alt="{escape(alt)}" '
+            f'draggable="false">')
 
 
 def notes_page(course, title, drawings):
@@ -207,15 +198,13 @@ def day_heading(day):
 
 
 def home_page(course, notes):
-    """Every notes page, grouped by course day. notes has (page, title, first drawing) in course order."""
+    """Links to every notes page, grouped by course day. notes has (page, title) in course order."""
     body = [f"<main>\n<header>\n<h1>{escape(COURSES[course])}</h1>",
             f"<p>My notes on <a href=\"https://{course}.neuromatch.io/\">Neuromatch Academy's course</a>, "
             f"drawn one lecture at a time.</p>\n</header>"]
     for day, group in groupby(notes, key=lambda note: note[0].split("/")[1]):
         body.append(f"<section>\n{day_heading(day)}\n<ul>")
-        for page, title, drawing in group:
-            body.append(f'<li><a href="/{escape(page)}.html"><h3>{escape(title)}</h3>'
-                        f'{image(course, drawing, "", lazy=page != notes[0][0])}</a></li>')
+        body += [f'<li><a href="/{escape(page)}.html">{escape(title)}</a></li>' for page, title in group]
         body.append("</ul>\n</section>")
     body.append("</main>")
     return render(f"{COURSES[course]} notes", f"Drawn notes on Neuromatch Academy's {COURSES[course]} course.",
@@ -246,16 +235,16 @@ def build(course):
     titles, notes = read_titles(folder), []
     for page, drawings in find_drawings(folder).items():
         title = titles.get(page) or page.rsplit("/", 1)[-1].replace("_", " ")
-        notes.append((page, title, drawings[0]))
+        notes.append((page, title))
         (out / f"{page}.html").write_text(notes_page(course, title, drawings), encoding="utf-8")
     (out / "index.html").write_text(home_page(course, notes), encoding="utf-8")
     (out / "404.html").write_text(missing_page(course), encoding="utf-8")
     # Cloudflare serves only exact file names, so map the home page and addresses without .html.
-    redirects = ["/ /index.html 200"] + [f"/{page} /{page}.html 301" for page, _, _ in notes]
+    redirects = ["/ /index.html 200"] + [f"/{page} /{page}.html 301" for page, _ in notes]
     (out / "_redirects").write_text("\n".join(redirects) + "\n", encoding="utf-8")
 
     print(f"{course}: {len(notes)} notes page(s) in {out.relative_to(ROOT)}")
-    pages = {page for page, _, _ in notes}
+    pages = {page for page, _ in notes}
     for page in sorted(titles.keys() - pages):
         print(f"  no drawing yet: {course}/{page}.svg")
     for page in sorted(pages - titles.keys()):
