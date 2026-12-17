@@ -10,7 +10,7 @@ Each course folder is one site, with the same paths as the course's own site:
   notes    https://compneuro.bkowshik.in/tutorials/<day>/student/<lecture>.html
 
 A second drawing for the same lecture ends in _Video2, _Video3 and so on. <course>/notes.csv gives
-each lecture its title. A notes page shows the drawings and a link home, and nothing else.
+each lecture its title. A notes page shows the drawings, fitted to the window, and a link home.
 
 The look follows https://bkowshik.in: the same colors, and the same fonts from fonts/ (Source Serif 4 and
 Instrument Sans, both under the SIL Open Font License).
@@ -56,15 +56,68 @@ img {{ display: block; width: 100%; height: auto; }}
 """
 
 # The background is the one Excalidraw gives a dark drawing, so the drawing has no visible edge.
-NOTES_STYLE = """:root { color-scheme: dark; }
+# A drawing is as big as fits in the window without scrolling. The Home link needs a free spot in the top
+# left corner, so either the sides (84px each) or the top (48px) stay clear, whichever leaves more room.
+NOTES_STYLE = """:root { color-scheme: dark; --zoom: 1; }
 body { background: #121212; }
-nav { padding: 14px 18px 6px; }
-nav a { display: inline-flex; align-items: center; color: #eeede7; font: 16px/24px "Instrument Sans", sans-serif; text-decoration: none; }
-nav a:hover { opacity: .75; }
-a:focus-visible { outline: 2px dashed #b4a9ff; outline-offset: 1px; }
-main { padding: 0 8px 8px; }
-main a { display: block; cursor: zoom-in; }
+nav { position: fixed; z-index: 1; top: 8px; left: 8px; }
+nav a { display: inline-flex; align-items: center; padding: 4px 10px 4px 2px; border-radius: 6px; background: #121212; color: #eeede7; font: 16px/24px "Instrument Sans", sans-serif; text-decoration: none; }
+nav a:hover { color: #b4a9ff; }
+nav a:focus-visible { outline: 2px dashed #b4a9ff; }
+main div {
+  --fit: max(min(100vw - 168px, 100dvh * var(--ratio)), min(100vw - 16px, (100dvh - 48px) * var(--ratio)));
+  --space: calc(100dvh - var(--fit) / var(--ratio));
+  min-height: 100dvh; padding-top: min(max(var(--space) / 2, 48px), var(--space));
+}
+main img { width: calc(var(--fit) * var(--zoom)); margin: 0 auto; cursor: zoom-in; touch-action: pan-x pan-y pinch-zoom; user-select: none; }
+.zoomed main div { width: max-content; min-width: 100%; padding-top: 48px; }
+.zoomed main img { cursor: zoom-out; }
+.zoomed main img:active { cursor: grabbing; }
 h1 { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }"""
+
+# Pinching to zoom is the browser's own. This adds the rest: click a spot to zoom in on it and click again
+# to go back, drag to move around, and the + - 0 keys.
+NOTES_SCRIPT = """<script>
+const root = document.documentElement;
+let zoom = 1, drag = null, dragged = false;
+
+// Change the zoom and keep the point (x, y) of the drawing where it is on the screen.
+function setZoom(next, img, x, y) {
+  const before = img.getBoundingClientRect();
+  zoom = next < 1.01 ? 1 : Math.min(8, next);
+  root.style.setProperty('--zoom', zoom);
+  root.classList.toggle('zoomed', zoom > 1);
+  const after = img.getBoundingClientRect();
+  scrollBy(after.left + (x - before.left) / before.width * after.width - x,
+           after.top + (y - before.top) / before.height * after.height - y);
+}
+
+for (const img of document.querySelectorAll('main img')) {
+  img.addEventListener('click', e => { if (!dragged) setZoom(zoom > 1 ? 1 : 3, img, e.clientX, e.clientY); });
+  img.addEventListener('pointerdown', e => {
+    dragged = false;
+    if (e.pointerType === 'mouse' && e.button === 0 && zoom > 1) {
+      drag = { x: e.clientX, y: e.clientY };
+      img.setPointerCapture(e.pointerId);
+    }
+  });
+  img.addEventListener('pointermove', e => {
+    if (!drag || (!dragged && Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 4)) return;
+    dragged = true;
+    scrollBy(drag.x - e.clientX, drag.y - e.clientY);
+    drag = { x: e.clientX, y: e.clientY };
+  });
+  for (const end of ['pointerup', 'pointercancel']) img.addEventListener(end, () => { drag = null; });
+}
+
+addEventListener('keydown', e => {
+  const next = { '+': zoom * 1.5, '=': zoom * 1.5, '-': zoom / 1.5, '0': 1, 'Escape': 1 }[e.key];
+  if (next === undefined || e.altKey) return;
+  e.preventDefault();
+  const x = innerWidth / 2, y = innerHeight / 2, at = document.elementFromPoint(x, y);
+  setZoom(next, at && at.matches('main img') ? at : document.querySelector('main img'), x, y);
+});
+</script>"""
 
 HOME_STYLE = """:root { color-scheme: light dark; --paper: #faf9f5; --ink: #141413; --soft: #30302e; --muted: #6b6a63; --line: #e5e2d7; --accent: #5b4fc9; }
 @media (prefers-color-scheme: dark) { :root { --paper: #1b1a18; --ink: #eeede7; --soft: #cfcdc4; --muted: #a3a197; --line: #353430; --accent: #b4a9ff; } }
@@ -123,18 +176,24 @@ def natural(text):
     return [int(part) if part.isdigit() else part for part in re.split(r"(\d+)", text)]
 
 
+def size(course, path):
+    """Width and height of a drawing, from its <svg> tag."""
+    tag = (ROOT / course / path).read_text(encoding="utf-8").partition("<svg")[2].partition(">")[0]
+    return [re.search(rf'\b{side}="([\d.]+)"', tag)[1] for side in ("width", "height")]
+
+
 def image(course, path, alt, lazy=False):
     """An <img> with the drawing's own size, so the page keeps its place while the drawing loads."""
-    head = (ROOT / course / path).read_text(encoding="utf-8").partition("<svg")[2].partition(">")[0]
-    size = " ".join(re.findall(r'\b(?:width|height)="[\d.]+"', head))
-    return f'<img src="/{escape(path)}" {size} alt="{escape(alt)}"{' loading="lazy"' if lazy else ""}>'
+    width, height = size(course, path)
+    return (f'<img src="/{escape(path)}" width="{width}" height="{height}" alt="{escape(alt)}" draggable="false"'
+            f'{" loading=lazy" if lazy else ""}>')
 
 
 def notes_page(course, title, drawings):
-    images = "\n".join(f'<a href="/{escape(path)}">{image(course, path, f"Drawn notes: {title}")}</a>'
-                       for path in drawings)
+    images = "\n".join(f'<div style="--ratio: calc({" / ".join(size(course, path))})">'
+                       f'{image(course, path, f"Drawn notes: {title}")}</div>' for path in drawings)
     return render(f"{title} | {COURSES[course]} notes", f"Drawn notes: {title}.", NOTES_STYLE,
-                  f'<nav><a href="/">{CHEVRON}Home</a></nav>\n<main>\n<h1>{escape(title)}</h1>\n{images}\n</main>')
+                  f'<nav><a href="/">{CHEVRON}Home</a></nav>\n<main>\n<h1>{escape(title)}</h1>\n{images}\n</main>\n{NOTES_SCRIPT}')
 
 
 def day_heading(day):
