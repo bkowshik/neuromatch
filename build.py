@@ -56,21 +56,23 @@ img {{ display: block; width: 100%; height: auto; }}
 """
 
 # The background is the one Excalidraw gives a dark drawing, so the drawing has no visible edge.
-# A drawing is as big as fits in the window without scrolling. The Home link needs a free spot in the top
-# left corner, so either the sides (84px each) or the top (48px) stay clear, whichever leaves more room.
+# A drawing is as big as fits in the window without scrolling. The way home is a dim icon in the bottom left
+# corner, 44px square. Either the sides or the bottom stay clear for it, whichever leaves more room.
 NOTES_STYLE = """:root { color-scheme: dark; --zoom: 1; }
 body { background: #121212; }
-nav { position: fixed; z-index: 1; top: 8px; left: 8px; }
-nav a { display: inline-flex; align-items: center; padding: 4px 10px 4px 2px; border-radius: 6px; background: #121212; color: #eeede7; font: 16px/24px "Instrument Sans", sans-serif; text-decoration: none; }
-nav a:hover { color: #b4a9ff; }
-nav a:focus-visible { outline: 2px dashed #b4a9ff; }
+nav { position: fixed; bottom: 0; left: 0; }
+nav a { display: block; padding: 12px; color: #6a6a6a; transition: color .15s; }
+nav a:hover, nav a:focus-visible { color: #eeede7; }
+nav a:focus-visible { outline: 2px dashed #b4a9ff; outline-offset: -6px; }
+nav svg { display: block; }
+.zoomed nav { display: none; }
 main div {
-  --fit: max(min(100vw - 168px, 100dvh * var(--ratio)), min(100vw - 16px, (100dvh - 48px) * var(--ratio)));
+  --fit: max(min(100vw - 88px, 100dvh * var(--ratio)), min(100vw - 16px, (100dvh - 44px) * var(--ratio)));
   --space: calc(100dvh - var(--fit) / var(--ratio));
-  min-height: 100dvh; padding-top: min(max(var(--space) / 2, 48px), var(--space));
+  min-height: 100dvh; padding-top: max(0px, min(var(--space) / 2, var(--space) - 44px));
 }
 main img { width: calc(var(--fit) * var(--zoom)); margin: 0 auto; cursor: zoom-in; touch-action: pan-x pan-y pinch-zoom; user-select: none; }
-.zoomed main div { width: max-content; min-width: 100%; padding-top: 48px; }
+.zoomed main div { width: max-content; min-width: 100%; padding-top: 0; }
 .zoomed main img { cursor: zoom-out; }
 .zoomed main img:active { cursor: grabbing; }
 h1 { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }"""
@@ -145,8 +147,9 @@ li a:hover h3 { text-decoration: underline 1px; text-underline-offset: 4px; }
   li:only-child { grid-column: 1 / -1; }
 }"""
 
-CHEVRON = ('<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
-           'stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>')
+HOME_ICON = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+             'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+             '<path d="M5 12H3l9-9 9 9h-2M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>')
 
 
 def render(title, description, style, body):
@@ -193,7 +196,7 @@ def notes_page(course, title, drawings):
     images = "\n".join(f'<div style="--ratio: calc({" / ".join(size(course, path))})">'
                        f'{image(course, path, f"Drawn notes: {title}")}</div>' for path in drawings)
     return render(f"{title} | {COURSES[course]} notes", f"Drawn notes: {title}.", NOTES_STYLE,
-                  f'<nav><a href="/">{CHEVRON}Home</a></nav>\n<main>\n<h1>{escape(title)}</h1>\n{images}\n</main>\n{NOTES_SCRIPT}')
+                  f'<nav><a href="/" title="Home" aria-label="Home">{HOME_ICON}</a></nav>\n<main>\n<h1>{escape(title)}</h1>\n{images}\n</main>\n{NOTES_SCRIPT}')
 
 
 def day_heading(day):
