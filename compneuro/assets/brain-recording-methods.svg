@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1592" width="1800" height="1592" role="img" aria-labelledby="t d" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<title id="t">Ways to study brain activity</title><desc id="d">Twelve methods for studying the brain, each drawn as a box showing the range of times (horizontal) and sizes (vertical) it covers, on logarithmic scales.</desc>
+<rect width="1800" height="1592" fill="#fff"/>
+<g id="heading">
+<text x="56.0" y="72.0" font-size="42" fill="#1f1a24" text-anchor="start" font-weight="700">Ways to study brain activity</text>
+<text x="56.0" y="106.0" font-size="21" fill="#55505c" text-anchor="start">Each box shows the sizes and time spans that one method can study</text>
+</g>
+<g id="legend">
+<rect x="330" y="142" width="30" height="20" rx="5" fill="none" fill-opacity=".14" stroke="#2563c8" stroke-width="4"/>
+<text x="372.0" y="159.0" font-size="19" fill="#1f1a24" text-anchor="start">Measures from outside the head</text>
+<rect x="689.0" y="142" width="30" height="20" rx="5" fill="none" fill-opacity=".14" stroke="#c04a10" stroke-width="4"/>
+<text x="731.0" y="159.0" font-size="19" fill="#1f1a24" text-anchor="start">Uses electrodes</text>
+<rect x="911.5" y="142" width="30" height="20" rx="5" fill="none" fill-opacity=".14" stroke="#008562" stroke-width="4"/>
+<text x="953.5" y="159.0" font-size="19" fill="#1f1a24" text-anchor="start">Uses light</text>
+<rect x="1088.5" y="142" width="30" height="20" rx="5" fill="#4a4550" fill-opacity=".14" stroke="#4a4550" stroke-width="4"/>
+<text x="1130.5" y="159.0" font-size="19" fill="#1f1a24" text-anchor="start">Changes the brain</text>
+</g>
+<g id="axes">
+<rect x="330" y="196" width="1414" height="186" fill="#f5f2f8"/>
+<path d="M434.7,196V1124" stroke="#ece9ef"/>
+<text x="434.7" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">1 ms</text>
+<text x="434.7" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">−3</text>
+<path d="M539.5,196V1124" stroke="#ece9ef"/>
+<text x="539.5" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">10 ms</text>
+<text x="539.5" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">−2</text>
+<path d="M644.2,196V1124" stroke="#ece9ef"/>
+<text x="644.2" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">100 ms</text>
+<text x="644.2" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">−1</text>
+<path d="M749.0,196V1124" stroke="#ece9ef"/>
+<text x="749.0" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">1 s</text>
+<text x="749.0" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">0</text>
+<path d="M853.7,196V1124" stroke="#ece9ef"/>
+<text x="853.7" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">10 s</text>
+<text x="853.7" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">1</text>
+<path d="M958.4,196V1124" stroke="#ece9ef"/>
+<text x="958.4" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">1.7 min</text>
+<text x="958.4" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">2</text>
+<path d="M1063.2,196V1124" stroke="#ece9ef"/>
+<text x="1063.2" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">17 min</text>
+<text x="1063.2" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">3</text>
+<path d="M1167.9,196V1124" stroke="#ece9ef"/>
+<text x="1167.9" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">2.8 hours</text>
+<text x="1167.9" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">4</text>
+<path d="M1272.7,196V1124" stroke="#ece9ef"/>
+<text x="1272.7" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">28 hours</text>
+<text x="1272.7" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">5</text>
+<path d="M1377.4,196V1124" stroke="#ece9ef"/>
+<text x="1377.4" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">12 days</text>
+<text x="1377.4" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">6</text>
+<path d="M1482.1,196V1124" stroke="#ece9ef"/>
+<text x="1482.1" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">4 months</text>
+<text x="1482.1" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">7</text>
+<path d="M1586.9,196V1124" stroke="#ece9ef"/>
+<text x="1586.9" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">3 years</text>
+<text x="1586.9" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">8</text>
+<path d="M1691.6,196V1124" stroke="#ece9ef"/>
+<text x="1691.6" y="1156.0" font-size="18.5" fill="#1f1a24" text-anchor="middle">32 years</text>
+<text x="1691.6" y="1180.0" font-size="16" fill="#55505c" text-anchor="middle">9</text>
+<path d="M330,407.7H1744" stroke="#ece9ef"/>
+<text x="286.0" y="413.7" font-size="18.5" fill="#1f1a24" text-anchor="end">10 cm</text>
+<text x="318.0" y="413.7" font-size="16" fill="#55505c" text-anchor="end">2</text>
+<path d="M330,519.7H1744" stroke="#ece9ef"/>
+<text x="286.0" y="525.7" font-size="18.5" fill="#1f1a24" text-anchor="end">1 cm</text>
+<text x="318.0" y="525.7" font-size="16" fill="#55505c" text-anchor="end">1</text>
+<path d="M330,631.6H1744" stroke="#ece9ef"/>
+<text x="286.0" y="637.6" font-size="18.5" fill="#1f1a24" text-anchor="end">1 mm</text>
+<text x="318.0" y="637.6" font-size="16" fill="#55505c" text-anchor="end">0</text>
+<path d="M330,743.5H1744" stroke="#ece9ef"/>
+<text x="286.0" y="749.5" font-size="18.5" fill="#1f1a24" text-anchor="end">0.1 mm</text>
+<text x="318.0" y="749.5" font-size="16" fill="#55505c" text-anchor="end">−1</text>
+<path d="M330,855.4H1744" stroke="#ece9ef"/>
+<text x="286.0" y="861.4" font-size="18.5" fill="#1f1a24" text-anchor="end">10 µm</text>
+<text x="318.0" y="861.4" font-size="16" fill="#55505c" text-anchor="end">−2</text>
+<path d="M330,967.3H1744" stroke="#ece9ef"/>
+<text x="286.0" y="973.3" font-size="18.5" fill="#1f1a24" text-anchor="end">1 µm</text>
+<text x="318.0" y="973.3" font-size="16" fill="#55505c" text-anchor="end">−3</text>
+<path d="M330,1079.2H1744" stroke="#ece9ef"/>
+<text x="286.0" y="1085.2" font-size="18.5" fill="#1f1a24" text-anchor="end">0.1 µm</text>
+<text x="318.0" y="1085.2" font-size="16" fill="#55505c" text-anchor="end">−4</text>
+<path d="M330,382H1744" stroke="#c9c4ce" stroke-dasharray="6 5"/>
+<text x="56.0" y="295.0" font-size="18.5" fill="#55505c" text-anchor="start" font-weight="700">Brain</text>
+<text x="318.0" y="284.0" font-size="18.5" fill="#1f1a24" text-anchor="end">Whole brain,</text>
+<text x="318.0" y="308.0" font-size="18.5" fill="#1f1a24" text-anchor="end">about 17 cm</text>
+<text x="56.0" y="526.8" font-size="18.5" fill="#55505c" text-anchor="start" font-weight="700">Map</text>
+<text x="56.0" y="642.0" font-size="18.5" fill="#55505c" text-anchor="start" font-weight="700">Column</text>
+<text x="56.0" y="751.7" font-size="18.5" fill="#55505c" text-anchor="start" font-weight="700">Layer</text>
+<text x="56.0" y="822.2" font-size="18.5" fill="#55505c" text-anchor="start" font-weight="700">Neuron</text>
+<text x="56.0" y="931.9" font-size="18.5" fill="#55505c" text-anchor="start" font-weight="700">Dendrite</text>
+<text x="56.0" y="1038.2" font-size="18.5" fill="#55505c" text-anchor="start" font-weight="700">Synapse</text>
+<rect x="330" y="196" width="1414" height="928" fill="none" stroke="#c9c4ce"/>
+<text x="1037.0" y="1218.0" font-size="19" fill="#1f1a24" text-anchor="middle" font-weight="700">Time, with log₁₀ seconds below</text>
+<text x="318.0" y="176.0" font-size="19" fill="#1f1a24" text-anchor="end" font-weight="700">Size, with log₁₀ mm</text>
+</g>
+<g id="methods" stroke-width="5">
+<rect x="454.3" y="364.0" width="667.1" height="210.5" rx="14" fill="#4a4550" fill-opacity=".1" stroke="#4a4550" pointer-events="all"><title>TMS
+Fastest: 1.3 ms (effects differ between pulses 1 to 6 ms apart)
+Longest: 1 h (effects last up to 60 min after stimulation)
+Smallest: 3.2 mm (under 2 mm wide in monkeys; about 25 mm in models of people)
+Largest: 17 cm (widest coils spread over about 270 cm2)</title></rect>
+<rect x="1266.1" y="308.0" width="388.4" height="270.2" rx="14" fill="#4a4550" fill-opacity=".1" stroke="#4a4550" pointer-events="all"><title>Natural lesions
+Fastest: 1 day (stroke patients tested within 24 h)
+Longest: 14 years (patient E.P. was studied for 14 years)
+Smallest: 3 mm (small strokes (lacunes) start at about 3 mm)
+Largest: 17 cm (a patient born with only one hemisphere)</title></rect>
+<rect x="1103.0" y="224.0" width="613.7" height="743.3" rx="14" fill="#4a4550" fill-opacity=".1" stroke="#4a4550" pointer-events="all"><title>Induced lesions
+Fastest: 40 min (a dendrite imaged 40 min after one spine was removed, in mice)
+Longest: 55 years (patient H.M. lived 55 years with his surgical lesion)
+Smallest: 1 µm (single dendritic spines removed by laser, in mice)
+Largest: 17 cm (adults who had one hemisphere removed)</title></rect>
+<rect x="393.9" y="308.0" width="790.6" height="229.0" rx="14" fill="none" stroke="#2563c8" pointer-events="all"><title>MEG &amp; ERP
+Fastest: 0.41 ms (responses at 850-1200 Hz, so single waves last about 0.4-0.6 ms)
+Longest: 4 h (4 h overnight MEG recording)
+Smallest: 7 mm (signals about 7 mm apart told apart in visual cortex)
+Largest: 17 cm (whole brain, about 17 cm long)</title></rect>
+<rect x="755.2" y="280.0" width="446.2" height="402.6" rx="14" fill="none" stroke="#2563c8" pointer-events="all"><title>fMRI
+Fastest: 1.1 s (follows brain rhythms up to 0.75 Hz, one cycle per 1.3 s)
+Longest: 5.8 h (all-night scans averaging 5.8 h)
+Smallest: 350 µm (0.35 mm detail at 7 tesla)
+Largest: 17 cm (whole brain, about 17 cm long)</title></rect>
+<rect x="798.9" y="252.0" width="545.0" height="334.8" rx="14" fill="none" stroke="#2563c8" pointer-events="all"><title>PET
+Fastest: 3 s (functional PET at a time resolution of 3 s)
+Longest: 5.5 days (one tracer dose scanned from day 2 to day 5)
+Smallest: 2.5 mm (newest brain scanner resolves 1.6-2.9 mm)
+Largest: 17 cm (whole brain, about 17 cm long)</title></rect>
+<rect x="370.8" y="446.6" width="1209.4" height="296.9" rx="14" fill="none" stroke="#c04a10" pointer-events="all"><title>Multi-unit
+Fastest: 0.25 ms (sub-millisecond; spikes sampled at 30 kHz)
+Longest: 2.7 years (spikes still recorded 1000 days after implant, in a person)
+Smallest: 100 µm (one electrode picks up neurons up to 50 um away on each side)
+Largest: 4.5 cm (recording sites along a 45 mm probe, in monkeys)</title></rect>
+<rect x="393.9" y="777.2" width="1140.5" height="87.2" rx="14" fill="none" stroke="#c04a10" pointer-events="all"><title>Single-unit
+Fastest: 0.41 ms (sub-millisecond; spikes sampled at 30 kHz)
+Longest: 1 year (same neurons followed for a year, in mice)
+Smallest: 8.3 µm (the smallest neurons have cell bodies 5.9 um wide)
+Largest: 50 µm (one neuron, typically 10-50 um)</title></rect>
+<rect x="400.9" y="784.2" width="713.5" height="225.7" rx="14" fill="none" stroke="#c04a10" pointer-events="all"><title>Patch clamp
+Fastest: 0.41 ms (synaptic currents that rise and decay in under 1 ms)
+Longest: 1 h (recordings up to 60 min, in moving rats)
+Smallest: 420 nm (synaptic terminals patched with a 0.4 um pipette tip, in culture)
+Largest: 50 µm (whole-cell mode reads one whole neuron, typically 10-50 um)</title></rect>
+<rect x="447.3" y="336.0" width="724.1" height="400.5" rx="14" fill="none" stroke="#008562" pointer-events="all"><title>Optical imaging
+Fastest: 1.3 ms (voltage-sensitive dyes resolve under 1 ms)
+Longest: 3 h (3 h recording, in mice)
+Smallest: 100 µm (about 0.1 mm detail)
+Largest: 17 cm (whole-head optical tomography)</title></rect>
+<rect x="466.3" y="519.7" width="888.3" height="528.4" rx="14" fill="none" stroke="#008562" pointer-events="all"><title>Light microscopy
+Fastest: 2 ms (camera imaging of voltage at 500 frames per second, in mice)
+Longest: 7 days (5-7 days of time-lapse, cultured neural stem cells)
+Smallest: 190 nm (0.19 um detail, in living mice and zebrafish)
+Largest: 1 cm (1 cm wide view of mouse cortex)</title></rect>
+<rect x="384.8" y="548.8" width="736.6" height="547.8" rx="14" fill="none" stroke="#008562" pointer-events="all"><title>Laser imaging &amp; optogenetics
+Fastest: 0.33 ms (two-photon imaging at 3000 frames per second, in mice)
+Longest: 1 h (two-photon voltage imaging for 1 h, in awake mice)
+Smallest: 70 nm (0.07 um detail (STED), in a living mouse brain)
+Largest: 5.5 mm (5 mm wide view, in mice)</title></rect>
+</g>
+<g id="labels" pointer-events="none">
+<text x="481.9" y="316.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">MEG &amp; ERP</text>
+<text x="481.9" y="316.0" font-size="22" fill="#2563c8" text-anchor="start" font-weight="700">MEG &amp; ERP</text>
+<text x="853.7" y="288.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">fMRI</text>
+<text x="853.7" y="288.0" font-size="22" fill="#2563c8" text-anchor="start" font-weight="700">fMRI</text>
+<text x="853.7" y="260.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">PET</text>
+<text x="853.7" y="260.0" font-size="22" fill="#2563c8" text-anchor="start" font-weight="700">PET</text>
+<text x="481.9" y="344.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Optical imaging</text>
+<text x="481.9" y="344.0" font-size="22" fill="#008562" text-anchor="start" font-weight="700">Optical imaging</text>
+<text x="481.9" y="372.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">TMS</text>
+<text x="481.9" y="372.0" font-size="22" fill="#4a4550" text-anchor="start" font-weight="700">TMS</text>
+<text x="1461.2" y="316.0" font-size="22" fill="#fff" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Natural lesions</text>
+<text x="1461.2" y="316.0" font-size="22" fill="#4a4550" text-anchor="middle" font-weight="700">Natural lesions</text>
+<text x="1461.2" y="232.0" font-size="22" fill="#fff" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Induced lesions</text>
+<text x="1461.2" y="232.0" font-size="22" fill="#4a4550" text-anchor="middle" font-weight="700">Induced lesions</text>
+<text x="1550.2" y="751.5" font-size="22" fill="#fff" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Multi-unit</text>
+<text x="1550.2" y="751.5" font-size="22" fill="#c04a10" text-anchor="end" font-weight="700">Multi-unit</text>
+<text x="1508.3" y="828.7" font-size="22" fill="#fff" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Single-unit</text>
+<text x="1508.3" y="828.7" font-size="22" fill="#c04a10" text-anchor="end" font-weight="700">Single-unit</text>
+<text x="492.3" y="1017.8" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Patch clamp</text>
+<text x="492.3" y="1017.8" font-size="22" fill="#c04a10" text-anchor="start" font-weight="700">Patch clamp</text>
+<text x="1152.2" y="1056.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Light microscopy</text>
+<text x="1152.2" y="1056.0" font-size="22" fill="#008562" text-anchor="start" font-weight="700">Light microscopy</text>
+<text x="424.3" y="1104.6" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Laser imaging &amp; optogenetics</text>
+<text x="424.3" y="1104.6" font-size="22" fill="#008562" text-anchor="start" font-weight="700">Laser imaging &amp; optogenetics</text>
+</g>
+<g id="notes">
+<path d="M56,1260H1744" stroke="#e4e0e8"/>
+<text x="56.0" y="1296.0" font-size="18" fill="#55505c" text-anchor="start">Based on the chart in Neuromatch Academy’s intro slides (image: Eric DeWitt), which closely matches Fig. 3 of Churchland &amp; Sejnowski, Science, 1988.</text>
+<text x="56.0" y="1322.0" font-size="18" fill="#55505c" text-anchor="start">All 48 edges were checked against the sources below. 12 still match the slide. The other 36 moved, because a paper differed by more than about 2 times or the box ran past a whole brain.</text>
+<text x="56.0" y="1348.0" font-size="18" fill="#55505c" text-anchor="start">Each edge is the best found in a published study, often in animals or cultured cells. A typical study covers less. The regions are rough, not hard limits.</text>
+<text x="56.0" y="1374.0" font-size="18" fill="#55505c" text-anchor="start">A right edge is the longest single recording, implant or lasting effect. Lesions last for life, so theirs end at two patients: E.P. (14 years) and H.M. (55 years).</text>
+<text x="56.0" y="1400.0" font-size="18" fill="#55505c" text-anchor="start">Boxes that end in the shaded band cover a whole brain. Their tops are spread out, and TMS, optical imaging and patch clamp are drawn slightly small, only to keep lines apart.</text>
+<text x="56.0" y="1426.0" font-size="18" fill="#55505c" text-anchor="start">Light microscopy here means camera-based microscopes. Scanned lasers are under laser imaging. Optogenetics both uses light and changes the brain.</text>
+<text x="56.0" y="1452.0" font-size="18" fill="#55505c" text-anchor="start">Sources: MEG &amp; ERP, Fedele 2015, van Heumen 2021, Nasiotis 2017. fMRI, Lewis 2016, Moehlman 2019, Feinberg 2023. PET, Hahn 2024, Dijkers 2010, Li 2024.</text>
+<text x="56.0" y="1478.0" font-size="18" fill="#55505c" text-anchor="start">Multi-unit, Jun 2017, Simeral 2011, Rey 2015, Trautmann 2025. Single-unit, Jun 2017, Zhao 2023, Delvendahl 2015. Patch clamp, Geiger 1997, Lee 2006, Novak 2013, Stuart 1993.</text>
+<text x="56.0" y="1504.0" font-size="18" fill="#55505c" text-anchor="start">Optical imaging, Grinvald 2015, Zhang 2022, Lu 2017, Fogarty 2025. Light microscopy, Xiao 2021, Ortega 2011, Turcotte 2019, Kauvar 2020.</text>
+<text x="56.0" y="1530.0" font-size="18" fill="#55505c" text-anchor="start">Laser imaging, Wu 2020, Platisa 2023, Berning 2012, Sofroniew 2017. TMS, Kujirai 1993, Wischnewski 2015, Romero 2019, Deng 2013.</text>
+<text x="56.0" y="1556.0" font-size="18" fill="#55505c" text-anchor="start">Natural lesions, Hillis 2001, Insausti 2013, Wardlaw 2013, Muckli 2009. Induced lesions, Allegra Mascaro 2010, Augustinack 2014, Sacconi 2007, Kliemann 2019. Brain length, E. Chudler, University of Washington.</text>
+</g>
+</svg>

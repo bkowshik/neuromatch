@@ -1,0 +1,12 @@
+// Cloudflare Workers config for the computational neuroscience notes.
+// Build: python3 build.py compneuro    Deploy: npx wrangler deploy
+{
+  "name": "neuromatch", // must match the project name in the Cloudflare dashboard
+  "compatibility_date": "2026-12-16",
+  "routes": [{ "pattern": "compneuro.bkowshik.in", "custom_domain": true }],
+  "assets": {
+    "directory": "./_site/compneuro",
+    "html_handling": "none", // keep .html in the address, as on the course site
+    "not_found_handling": "404-page"
+  }
+}

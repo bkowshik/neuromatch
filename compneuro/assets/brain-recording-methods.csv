@@ -1,0 +1,49 @@
+method,group,edge,unit,slide_log10,log10,verdict,evidence,sources
+MEG & ERP,outside,fastest,s,-3.39,-3.390,holds,"responses at 850-1200 Hz, so single waves last about 0.4-0.6 ms",https://doi.org/10.1088/0967-3334/36/2/357
+MEG & ERP,outside,longest,s,0.66,4.158,moved,4 h overnight MEG recording,https://doi.org/10.3389/fnhum.2021.646426
+MEG & ERP,outside,smallest,mm,1.33,0.845,moved,signals about 7 mm apart told apart in visual cortex,https://doi.org/10.1016/j.neuroimage.2016.10.017
+MEG & ERP,outside,largest,mm,2.81,2.230,whole brain,"whole brain, about 17 cm long",https://staff.washington.edu/chudler/facts.html
+fMRI,outside,fastest,s,0.06,0.060,holds,"follows brain rhythms up to 0.75 Hz, one cycle per 1.3 s",https://doi.org/10.1073/pnas.1608117113
+fMRI,outside,longest,s,3.90,4.320,moved,all-night scans averaging 5.8 h,https://doi.org/10.1016/j.jneumeth.2018.09.019
+fMRI,outside,smallest,mm,0.09,-0.456,moved,0.35 mm detail at 7 tesla,https://doi.org/10.1038/s41592-023-02068-7
+fMRI,outside,largest,mm,2.84,2.230,whole brain,"whole brain, about 17 cm long",https://staff.washington.edu/chudler/facts.html
+PET,outside,fastest,s,2.04,0.477,moved,functional PET at a time resolution of 3 s,https://doi.org/10.1007/s00259-023-06542-4
+PET,outside,longest,s,5.68,5.680,holds,one tracer dose scanned from day 2 to day 5,https://doi.org/10.1038/clpt.2010.12
+PET,outside,smallest,mm,0.40,0.400,holds,newest brain scanner resolves 1.6-2.9 mm,https://doi.org/10.2967/jnumed.124.267767
+PET,outside,largest,mm,2.68,2.230,whole brain,"whole brain, about 17 cm long",https://staff.washington.edu/chudler/facts.html
+Multi-unit,electrode,fastest,s,-3.61,-3.610,holds,sub-millisecond; spikes sampled at 30 kHz,https://doi.org/10.1038/nature24636
+Multi-unit,electrode,longest,s,0.96,7.937,moved,"spikes still recorded 1000 days after implant, in a person",https://doi.org/10.1088/1741-2560/8/2/025027
+Multi-unit,electrode,smallest,mm,-2.23,-1.000,moved,one electrode picks up neurons up to 50 um away on each side,https://doi.org/10.1016/j.brainresbull.2015.04.007
+Multi-unit,electrode,largest,mm,0.06,1.653,moved,"recording sites along a 45 mm probe, in monkeys",https://doi.org/10.1038/s41593-025-01976-5
+Single-unit,electrode,fastest,s,-3.39,-3.390,holds,sub-millisecond; spikes sampled at 30 kHz,https://doi.org/10.1038/nature24636
+Single-unit,electrode,longest,s,5.36,7.499,moved,"same neurons followed for a year, in mice",https://doi.org/10.1038/s41593-023-01267-x
+Single-unit,electrode,smallest,mm,-2.08,-2.080,holds,the smallest neurons have cell bodies 5.9 um wide,https://doi.org/10.3389/fncel.2015.00093
+Single-unit,electrode,largest,mm,-1.65,-1.301,moved,"one neuron, typically 10-50 um",https://doi.org/10.1126/science.3055294
+Patch clamp,electrode,fastest,s,-3.39,-3.390,holds,synaptic currents that rise and decay in under 1 ms,https://doi.org/10.1016/s0896-6273(00)80339-6
+Patch clamp,electrode,longest,s,2.32,3.556,moved,"recordings up to 60 min, in moving rats",https://doi.org/10.1016/j.neuron.2006.07.004
+Patch clamp,electrode,smallest,mm,-2.81,-3.380,moved,"synaptic terminals patched with a 0.4 um pipette tip, in culture",https://doi.org/10.1016/j.neuron.2013.07.012
+Patch clamp,electrode,largest,mm,-2.38,-1.301,moved,"whole-cell mode reads one whole neuron, typically 10-50 um",https://doi.org/10.1007/BF00374949 https://doi.org/10.1126/science.3055294
+Optical imaging,light,fastest,s,-2.88,-2.880,holds,voltage-sensitive dyes resolve under 1 ms,https://doi.org/10.1007/978-3-319-17641-3_10
+Optical imaging,light,longest,s,-0.92,4.033,moved,"3 h recording, in mice",https://doi.org/10.1016/j.jneumeth.2021.109421
+Optical imaging,light,smallest,mm,0.49,-1.000,moved,about 0.1 mm detail,https://doi.org/10.1016/j.neuroimage.2017.01.006
+Optical imaging,light,largest,mm,2.32,2.230,whole brain,whole-head optical tomography,https://doi.org/10.1162/IMAG.a.54 https://staff.washington.edu/chudler/facts.html
+Light microscopy,light,fastest,s,0.73,-2.699,moved,"camera imaging of voltage at 500 frames per second, in mice",https://doi.org/10.1016/j.isci.2021.103263
+Light microscopy,light,longest,s,3.76,5.782,moved,"5-7 days of time-lapse, cultured neural stem cells",https://doi.org/10.1038/nprot.2011.404
+Light microscopy,light,smallest,mm,-3.27,-3.721,moved,"0.19 um detail, in living mice and zebrafish",https://doi.org/10.1073/pnas.1819965116
+Light microscopy,light,largest,mm,-1.15,1.000,moved,1 cm wide view of mouse cortex,https://doi.org/10.1016/j.neuron.2020.04.023
+Laser imaging & optogenetics,light,fastest,s,-2.68,-3.477,moved,"two-photon imaging at 3000 frames per second, in mice",https://doi.org/10.1038/s41592-020-0762-7
+Laser imaging & optogenetics,light,longest,s,2.04,3.556,moved,"two-photon voltage imaging for 1 h, in awake mice",https://doi.org/10.1038/s41592-023-01820-3
+Laser imaging & optogenetics,light,smallest,mm,-3.48,-4.155,moved,"0.07 um detail (STED), in a living mouse brain",https://doi.org/10.1126/science.1215369
+Laser imaging & optogenetics,light,largest,mm,0.74,0.740,holds,"5 mm wide view, in mice",https://doi.org/10.1186/s12915-017-0426-y
+TMS,perturb,fastest,s,-2.88,-2.880,holds,effects differ between pulses 1 to 6 ms apart,https://doi.org/10.1113/jphysiol.1993.sp019912
+TMS,perturb,longest,s,1.97,3.556,moved,effects last up to 60 min after stimulation,https://doi.org/10.1016/j.brs.2015.03.004
+TMS,perturb,smallest,mm,0.51,0.510,holds,under 2 mm wide in monkeys; about 25 mm in models of people,https://doi.org/10.1038/s41467-019-10638-7 https://doi.org/10.1016/j.brs.2012.02.005
+TMS,perturb,largest,mm,2.36,2.230,whole brain,widest coils spread over about 270 cm2,https://doi.org/10.1016/j.brs.2012.02.005 https://staff.washington.edu/chudler/facts.html
+Natural lesions,perturb,fastest,s,5.75,4.937,moved,stroke patients tested within 24 h,https://doi.org/10.1002/ana.1265
+Natural lesions,perturb,longest,s,7.55,8.645,moved,patient E.P. was studied for 14 years,https://doi.org/10.1073/pnas.1306244110
+Natural lesions,perturb,smallest,mm,0.80,0.477,moved,small strokes (lacunes) start at about 3 mm,https://doi.org/10.1016/S1474-4422(13)70124-8
+Natural lesions,perturb,largest,mm,2.53,2.230,whole brain,a patient born with only one hemisphere,https://doi.org/10.1073/pnas.0809688106 https://staff.washington.edu/chudler/facts.html
+Induced lesions,perturb,fastest,s,4.04,3.380,moved,"a dendrite imaged 40 min after one spine was removed, in mice",https://doi.org/10.3389/fnene.2010.00021
+Induced lesions,perturb,longest,s,7.46,9.239,moved,patient H.M. lived 55 years with his surgical lesion,https://doi.org/10.1002/hipo.22354
+Induced lesions,perturb,smallest,mm,-0.13,-3.000,moved,"single dendritic spines removed by laser, in mice",https://doi.org/10.1117/1.2798723
+Induced lesions,perturb,largest,mm,0.64,2.230,whole brain,adults who had one hemisphere removed,https://doi.org/10.1016/j.celrep.2019.10.067 https://staff.washington.edu/chudler/facts.html

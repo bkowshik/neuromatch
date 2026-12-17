@@ -7,3 +7,7 @@
 > #OneThoughtAway
 >
 > [Post on X, December 16, 2026](https://x.com/bkowshik/status/2133028955041259665)
+
+## Computational Neuroscience
+
+- Day 1/200: [December 17, 2026](https://x.com/bkowshik/status/2133432111017472478)
