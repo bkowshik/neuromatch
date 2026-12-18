@@ -11,3 +11,4 @@
 ## Computational Neuroscience
 
 - Day 1/200: [December 17, 2026](https://x.com/bkowshik/status/2133432111017472478)
+- Day 2/200: [December 18, 2026](https://x.com/bkowshik/status/2133803852021580201)
