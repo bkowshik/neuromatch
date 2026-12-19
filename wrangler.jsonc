@@ -8,5 +8,6 @@
     "directory": "./_site/compneuro",
     "html_handling": "none", // keep .html in the address, as on the course site
     "not_found_handling": "404-page"
-  }
+  },
+  "previews": {} // lets Cloudflare build a preview of each pull request; the assets above are used as they are
 }
