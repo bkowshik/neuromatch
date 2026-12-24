@@ -10,6 +10,15 @@
 
 ## Computational Neuroscience
 
+My drawn notes for a lecture are at the lecture's own address, with `neuromatch.io` changed to `bkowshik.in`:
+
+- Lecture: https://compneuro.neuromatch.io/tutorials/W0D0_NeuroVideoSeries/student/W0D0_Tutorial1.html
+- Notes: https://compneuro.bkowshik.in/tutorials/W0D0_NeuroVideoSeries/student/W0D0_Tutorial1.html
+
+A lecture has notes once I've drawn them. [compneuro.bkowshik.in](https://compneuro.bkowshik.in) lists the ones so far.
+
+Daily posts on X:
+
 - Day 1/200: [December 17, 2026](https://x.com/bkowshik/status/2133432111017472478)
 - Day 2/200: [December 18, 2026](https://x.com/bkowshik/status/2133803852021580201)
 - Day 3/200: [December 19, 2026](https://x.com/bkowshik/status/2134122994469683566)
