@@ -26,3 +26,4 @@ Daily posts on X:
 - Day 5/200: [December 24, 2026](https://x.com/bkowshik/status/2135968734938640460), [second post](https://x.com/bkowshik/status/2136102815793914213)
 - Day 6/200: [December 25, 2026](https://x.com/bkowshik/status/2136343858351067451)
 - Day 7/200: [December 28, 2026](https://x.com/bkowshik/status/2137382657650823384), [second post](https://x.com/bkowshik/status/2137433852180381870)
+- Day 8/200: [December 29, 2026](https://x.com/bkowshik/status/2137840007834747019)
