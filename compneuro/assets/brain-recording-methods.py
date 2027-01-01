@@ -32,12 +32,12 @@ GROUPS = {  # color, legend text
     "perturb": ("#4a4550", "Changes the brain"),
 }
 # Row in the whole-brain band, counted up from the 17 cm line, so the tops do not overlap
-ROWS = {"TMS": 0, "Optical imaging": 1, "MEG & ERP": 2, "Natural lesions": 2, "fMRI": 3, "PET": 4, "Induced lesions": 5}
+ROWS = {"TMS": 0, "Optical imaging": 1, "MEG & EEG": 2, "Natural lesions": 3, "fMRI": 3, "PET": 4, "Induced lesions": 5}
 # Pixels to pull an edge inward where it would cover another box's line: left, top, right, bottom
 NUDGE = {"TMS": (7, 0, 0, 0), "Optical imaging": (0, 0, 0, 7), "Patch clamp": (7, 7, 7, 0)}
 # Where each label goes: log time, then log size, or the edge of the box it sits on
 LABELS = {
-    "MEG & ERP": (-2.55, "top", "start"),
+    "MEG & EEG": (-2.55, "top", "start"),
     "fMRI": (1.0, "top", "start"),
     "PET": (1.0, "top", "start"),
     "Optical imaging": (-2.55, "top", "start"),
@@ -61,7 +61,7 @@ NOTES = [
     "A right edge is the longest single recording, implant or lasting effect. Lesions last for life, so theirs end at two patients: E.P. (14 years) and H.M. (55 years).",
     "Boxes that end in the shaded band cover a whole brain. Their tops are spread out, and TMS, optical imaging and patch clamp are drawn slightly small, only to keep lines apart.",
     "Light microscopy here means camera-based microscopes. Scanned lasers are under laser imaging. Optogenetics both uses light and changes the brain.",
-    "Sources: MEG & ERP, Fedele 2015, van Heumen 2021, Nasiotis 2017. fMRI, Lewis 2016, Moehlman 2019, Feinberg 2023. PET, Hahn 2024, Dijkers 2010, Li 2024.",
+    "Sources: MEG & EEG (“MEG & ERP” on the slide), Fedele 2015, Kindja 2026, Nasiotis 2017. fMRI, Lewis 2016, Moehlman 2019, Feinberg 2023. PET, Hahn 2024, Dijkers 2010, Li 2024.",
     "Multi-unit, Jun 2017, Simeral 2011, Rey 2015, Trautmann 2025. Single-unit, Jun 2017, Zhao 2023, Delvendahl 2015. Patch clamp, Geiger 1997, Lee 2006, Novak 2013, Stuart 1993.",
     "Optical imaging, Grinvald 2015, Zhang 2022, Lu 2017, Fogarty 2025. Light microscopy, Xiao 2021, Ortega 2011, Turcotte 2019, Kauvar 2020.",
     "Laser imaging, Wu 2020, Platisa 2023, Berning 2012, Sofroniew 2017. TMS, Kujirai 1993, Wischnewski 2015, Romero 2019, Deng 2013.",

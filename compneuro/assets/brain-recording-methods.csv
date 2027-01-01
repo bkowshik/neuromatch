@@ -1,8 +1,8 @@
 method,group,edge,unit,slide_log10,log10,verdict,evidence,sources
-MEG & ERP,outside,fastest,s,-3.39,-3.390,holds,"responses at 850-1200 Hz, so single waves last about 0.4-0.6 ms",https://doi.org/10.1088/0967-3334/36/2/357
-MEG & ERP,outside,longest,s,0.66,4.158,moved,4 h overnight MEG recording,https://doi.org/10.3389/fnhum.2021.646426
-MEG & ERP,outside,smallest,mm,1.33,0.845,moved,signals about 7 mm apart told apart in visual cortex,https://doi.org/10.1016/j.neuroimage.2016.10.017
-MEG & ERP,outside,largest,mm,2.81,2.230,whole brain,"whole brain, about 17 cm long",https://staff.washington.edu/chudler/facts.html
+MEG & EEG,outside,fastest,s,-3.39,-3.390,holds,"responses at 850-1200 Hz, so single waves last about 0.4-0.6 ms",https://doi.org/10.1088/0967-3334/36/2/357
+MEG & EEG,outside,longest,s,0.66,5.491,moved,EEG worn at home for up to 86 h,https://doi.org/10.1016/j.yebeh.2026.111206
+MEG & EEG,outside,smallest,mm,1.33,0.845,moved,signals about 7 mm apart told apart in visual cortex,https://doi.org/10.1016/j.neuroimage.2016.10.017
+MEG & EEG,outside,largest,mm,2.81,2.230,whole brain,"whole brain, about 17 cm long",https://staff.washington.edu/chudler/facts.html
 fMRI,outside,fastest,s,0.06,0.060,holds,"follows brain rhythms up to 0.75 Hz, one cycle per 1.3 s",https://doi.org/10.1073/pnas.1608117113
 fMRI,outside,longest,s,3.90,4.320,moved,all-night scans averaging 5.8 h,https://doi.org/10.1016/j.jneumeth.2018.09.019
 fMRI,outside,smallest,mm,0.09,-0.456,moved,0.35 mm detail at 7 tesla,https://doi.org/10.1038/s41592-023-02068-7

@@ -97,7 +97,7 @@ Fastest: 1.3 ms (effects differ between pulses 1 to 6 ms apart)
 Longest: 1 h (effects last up to 60 min after stimulation)
 Smallest: 3.2 mm (under 2 mm wide in monkeys; about 25 mm in models of people)
 Largest: 17 cm (widest coils spread over about 270 cm2)</title></rect>
-<rect x="1266.1" y="308.0" width="388.4" height="270.2" rx="14" fill="#4a4550" fill-opacity=".1" stroke="#4a4550" pointer-events="all"><title>Natural lesions
+<rect x="1266.1" y="280.0" width="388.4" height="298.2" rx="14" fill="#4a4550" fill-opacity=".1" stroke="#4a4550" pointer-events="all"><title>Natural lesions
 Fastest: 1 day (stroke patients tested within 24 h)
 Longest: 14 years (patient E.P. was studied for 14 years)
 Smallest: 3 mm (small strokes (lacunes) start at about 3 mm)
@@ -107,9 +107,9 @@ Fastest: 40 min (a dendrite imaged 40 min after one spine was removed, in mice)
 Longest: 55 years (patient H.M. lived 55 years with his surgical lesion)
 Smallest: 1 µm (single dendritic spines removed by laser, in mice)
 Largest: 17 cm (adults who had one hemisphere removed)</title></rect>
-<rect x="393.9" y="308.0" width="790.6" height="229.0" rx="14" fill="none" stroke="#2563c8" pointer-events="all"><title>MEG &amp; ERP
+<rect x="393.9" y="308.0" width="930.2" height="229.0" rx="14" fill="none" stroke="#2563c8" pointer-events="all"><title>MEG &amp; EEG
 Fastest: 0.41 ms (responses at 850-1200 Hz, so single waves last about 0.4-0.6 ms)
-Longest: 4 h (4 h overnight MEG recording)
+Longest: 3.6 days (EEG worn at home for up to 86 h)
 Smallest: 7 mm (signals about 7 mm apart told apart in visual cortex)
 Largest: 17 cm (whole brain, about 17 cm long)</title></rect>
 <rect x="755.2" y="280.0" width="446.2" height="402.6" rx="14" fill="none" stroke="#2563c8" pointer-events="all"><title>fMRI
@@ -154,8 +154,8 @@ Smallest: 70 nm (0.07 um detail (STED), in a living mouse brain)
 Largest: 5.5 mm (5 mm wide view, in mice)</title></rect>
 </g>
 <g id="labels" pointer-events="none">
-<text x="481.9" y="316.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">MEG &amp; ERP</text>
-<text x="481.9" y="316.0" font-size="22" fill="#2563c8" text-anchor="start" font-weight="700">MEG &amp; ERP</text>
+<text x="481.9" y="316.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">MEG &amp; EEG</text>
+<text x="481.9" y="316.0" font-size="22" fill="#2563c8" text-anchor="start" font-weight="700">MEG &amp; EEG</text>
 <text x="853.7" y="288.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">fMRI</text>
 <text x="853.7" y="288.0" font-size="22" fill="#2563c8" text-anchor="start" font-weight="700">fMRI</text>
 <text x="853.7" y="260.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">PET</text>
@@ -164,8 +164,8 @@ Largest: 5.5 mm (5 mm wide view, in mice)</title></rect>
 <text x="481.9" y="344.0" font-size="22" fill="#008562" text-anchor="start" font-weight="700">Optical imaging</text>
 <text x="481.9" y="372.0" font-size="22" fill="#fff" text-anchor="start" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">TMS</text>
 <text x="481.9" y="372.0" font-size="22" fill="#4a4550" text-anchor="start" font-weight="700">TMS</text>
-<text x="1461.2" y="316.0" font-size="22" fill="#fff" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Natural lesions</text>
-<text x="1461.2" y="316.0" font-size="22" fill="#4a4550" text-anchor="middle" font-weight="700">Natural lesions</text>
+<text x="1461.2" y="288.0" font-size="22" fill="#fff" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Natural lesions</text>
+<text x="1461.2" y="288.0" font-size="22" fill="#4a4550" text-anchor="middle" font-weight="700">Natural lesions</text>
 <text x="1461.2" y="232.0" font-size="22" fill="#fff" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Induced lesions</text>
 <text x="1461.2" y="232.0" font-size="22" fill="#4a4550" text-anchor="middle" font-weight="700">Induced lesions</text>
 <text x="1550.2" y="751.5" font-size="22" fill="#fff" text-anchor="end" font-weight="700" stroke="#fff" stroke-width="9" stroke-linejoin="round" aria-hidden="true">Multi-unit</text>
@@ -187,7 +187,7 @@ Largest: 5.5 mm (5 mm wide view, in mice)</title></rect>
 <text x="56.0" y="1374.0" font-size="18" fill="#55505c" text-anchor="start">A right edge is the longest single recording, implant or lasting effect. Lesions last for life, so theirs end at two patients: E.P. (14 years) and H.M. (55 years).</text>
 <text x="56.0" y="1400.0" font-size="18" fill="#55505c" text-anchor="start">Boxes that end in the shaded band cover a whole brain. Their tops are spread out, and TMS, optical imaging and patch clamp are drawn slightly small, only to keep lines apart.</text>
 <text x="56.0" y="1426.0" font-size="18" fill="#55505c" text-anchor="start">Light microscopy here means camera-based microscopes. Scanned lasers are under laser imaging. Optogenetics both uses light and changes the brain.</text>
-<text x="56.0" y="1452.0" font-size="18" fill="#55505c" text-anchor="start">Sources: MEG &amp; ERP, Fedele 2015, van Heumen 2021, Nasiotis 2017. fMRI, Lewis 2016, Moehlman 2019, Feinberg 2023. PET, Hahn 2024, Dijkers 2010, Li 2024.</text>
+<text x="56.0" y="1452.0" font-size="18" fill="#55505c" text-anchor="start">Sources: MEG &amp; EEG (“MEG &amp; ERP” on the slide), Fedele 2015, Kindja 2026, Nasiotis 2017. fMRI, Lewis 2016, Moehlman 2019, Feinberg 2023. PET, Hahn 2024, Dijkers 2010, Li 2024.</text>
 <text x="56.0" y="1478.0" font-size="18" fill="#55505c" text-anchor="start">Multi-unit, Jun 2017, Simeral 2011, Rey 2015, Trautmann 2025. Single-unit, Jun 2017, Zhao 2023, Delvendahl 2015. Patch clamp, Geiger 1997, Lee 2006, Novak 2013, Stuart 1993.</text>
 <text x="56.0" y="1504.0" font-size="18" fill="#55505c" text-anchor="start">Optical imaging, Grinvald 2015, Zhang 2022, Lu 2017, Fogarty 2025. Light microscopy, Xiao 2021, Ortega 2011, Turcotte 2019, Kauvar 2020.</text>
 <text x="56.0" y="1530.0" font-size="18" fill="#55505c" text-anchor="start">Laser imaging, Wu 2020, Platisa 2023, Berning 2012, Sofroniew 2017. TMS, Kujirai 1993, Wischnewski 2015, Romero 2019, Deng 2013.</text>
