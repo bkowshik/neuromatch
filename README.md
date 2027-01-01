@@ -28,3 +28,4 @@ Daily posts on X:
 - Day 7/200: [December 28, 2026](https://x.com/bkowshik/status/2137382657650823384), [second post](https://x.com/bkowshik/status/2137433852180381870)
 - Day 8/200: [December 29, 2026](https://x.com/bkowshik/status/2137840007834747019)
 - Day 9/200: [December 30, 2026](https://x.com/bkowshik/status/2138300210296279087)
+- Day 10/200: [January 1, 2027](https://x.com/bkowshik/status/2139019631692222490)
